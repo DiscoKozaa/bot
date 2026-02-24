@@ -1,0 +1,8 @@
+mss==10.1.0
+numpy==2.2.3
+opencv-python==4.11.0.86
+pyautogui==0.9.54
+pydirectinput==1.0.4
+pyautoit==0.6.5
+pywinauto==0.6.9
+pyserial==3.5

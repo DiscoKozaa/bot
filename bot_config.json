@@ -1,0 +1,438 @@
+{
+  "preview": false,
+  "failsafe": true,
+  "region": {
+    "left": 200,
+    "top": 150,
+    "width": 1000,
+    "height": 700
+  },
+  "targets": [
+    {
+      "name": "Dziki pies",
+      "files": [
+        "templates\\targets\\Dziki pies.png"
+      ],
+      "threshold": 0.7,
+      "category": "mob",
+      "icon": "templates\\targets\\Dziki pies2.png"
+    },
+    {
+      "name": "Wilk",
+      "files": [
+        "templates\\targets\\Wilk.png"
+      ],
+      "threshold": 0.7,
+      "category": "mob",
+      "icon": "templates\\targets\\wilk2.png"
+    },
+    {
+      "name": "G\u0142odny Zab\u0142\u0105kany Pies",
+      "files": [
+        "templates\\targets\\G\u0142odny zab\u0142\u0105kany pies.png"
+      ],
+      "threshold": 0.7,
+      "category": "mob",
+      "icon": "templates\\targets\\G\u0142odny zab\u0142\u0105kany pies2.png"
+    },
+    {
+      "name": "G\u0142odny Alfa Wilk",
+      "files": [
+        "templates\\targets\\Alfa wilk.png"
+      ],
+      "threshold": 0.7,
+      "category": "mob"
+    },
+    {
+      "name": "yang",
+      "files": [
+        "templates\\targets\\yang2.png"
+      ],
+      "threshold": 0.65,
+      "category": "item"
+    },
+    {
+      "name": "Dzik",
+      "files": [
+        "templates\\targets\\dzik.png"
+      ],
+      "threshold": 0.7,
+      "category": "mob"
+    },
+    {
+      "name": "G\u0142odny Nieb. Wilk",
+      "files": [
+        "templates\\targets\\g\u0142odny nieb wilk.png",
+        "templates\\targets\\g\u0142odny nieb wilk_1.png"
+      ],
+      "threshold": 0.75,
+      "category": "mob"
+    },
+    {
+      "name": "itemy og\u00f3lnie",
+      "files": [
+        "templates\\targets\\item.png"
+      ],
+      "threshold": 0.5,
+      "category": "item"
+    },
+    {
+      "name": "G\u0142odny nied\u017awied\u017a",
+      "files": [
+        "templates\\targets\\G\u0142odny niedz.png"
+      ],
+      "threshold": 0.7,
+      "category": "mob"
+    },
+    {
+      "name": "G\u0142odny szary alfa wilk",
+      "files": [
+        "templates\\targets\\G\u0142odny szary alfa wilk.png"
+      ],
+      "threshold": 0.7,
+      "category": "mob"
+    },
+    {
+      "name": "Bez",
+      "files": [
+        "templates\\targets\\Bez.png"
+      ],
+      "threshold": 0.85,
+      "category": "item"
+    },
+    {
+      "name": "Metin bitwy",
+      "files": [
+        "templates\\targets\\metin bitwy.png"
+      ],
+      "threshold": 0.85,
+      "category": "metin"
+    },
+    {
+      "name": "G\u0142odny nied\u017awied\u017a grizly",
+      "files": [
+        "templates\\targets\\G\u0142odny niedz grizly.png"
+      ],
+      "threshold": 0.7,
+      "category": "mob"
+    },
+    {
+      "name": "Zaprzys. \u0141ucznik",
+      "files": [
+        "templates\\targets\\2.png"
+      ],
+      "threshold": 0.7,
+      "category": "mob"
+    },
+    {
+      "name": "Zaprzy zo\u0142",
+      "files": [
+        "templates\\targets\\1.png"
+      ],
+      "threshold": 0.7,
+      "category": "mob"
+    },
+    {
+      "name": "pawi",
+      "files": [
+        "templates\\targets\\pawi.png"
+      ],
+      "threshold": 0.85,
+      "category": "item"
+    }
+  ],
+  "detection": {
+    "hold_target_timeout_s": 0.5,
+    "lock_target_enabled": true,
+    "strict_lock_target": true,
+    "prefer_center_target": true,
+    "lock_lost_timeout_s": 0.9,
+    "lock_switch_grace_s": 0.2,
+    "lock_reacquire_radius_px": 70.0,
+    "lock_far_switch_delta_px": 90.0,
+    "click_marker_ttl_s": 1.2,
+    "click_marker_max": 40,
+    "fps_log_interval_s": 1.0,
+    "target_fps": 60.0,
+    "loop_sleep_s": 0.001,
+    "active_targets": [
+      "Zaprzys. \u0141ucznik",
+      "Zaprzy zo\u0142"
+    ],
+    "active_items": [],
+    "show_only_best": false,
+    "prioritize_near_player_targets": true,
+    "near_player_grace_s": 1.0,
+    "ignore_top_px": 0
+  },
+  "combat": {
+    "attack_key": "",
+    "attack_interval_s": 0.25,
+    "skill_keys": [],
+    "skill_interval_s": 3.0,
+    "skill_press_count": 2,
+    "skill_press_hold_s": 0.05,
+    "skill_press_gap_s": 0.04,
+    "skill_use_key_down_up": true,
+    "click_target_interval_s": 0.22,
+    "click_button": "left",
+    "click_target_offset_x_px": 0,
+    "click_target_offset_y_px": 45,
+    "click_on_lock_acquire": true,
+    "click_min_stable_frames": 1,
+    "click_stability_radius_px": 90.0,
+    "click_prediction_enabled": false,
+    "click_prediction_lead_s": 0.0,
+    "click_prediction_max_px": 0.0,
+    "click_prediction_center_limit_px": 170.0,
+    "click_reaim_before_press": true,
+    "click_move_settle_s": 0.06,
+    "center_tolerance_px": 110,
+    "target_switch_min_hold_s": 1.2,
+    "click_hold_s": 0.04,
+    "click_only_when_off_center": false
+  },
+  "navigation": {
+    "search_forward_key": "w",
+    "search_forward_continuous": true,
+    "search_forward_interval_s": 0.55,
+    "search_forward_hold_s": 0.22,
+    "search_scan_after_s": 3.5,
+    "search_scan_full_turn_before_move": true,
+    "search_scan_full_rotation_px": 900.0,
+    "search_scan_speed_multiplier": 2.0,
+    "search_zoom_out_enabled": true,
+    "search_zoom_step": -4,
+    "search_zoom_interval_s": 0.55,
+    "search_rotate_enabled": true,
+    "search_rotate_button": "right",
+    "search_rotate_dx_px": 42,
+    "search_rotate_dy_px": 0,
+    "search_rotate_interval_s": 0.45,
+    "search_rotate_hold_s": 0.08,
+    "search_rotate_alternate": false,
+    "search_zoom_start_after_s": 1.8,
+    "search_zoom_max_steps_per_search": 2,
+    "search_rotate_smooth_steps": 7,
+    "search_rotate_smooth_step_delay_s": 0.01,
+    "search_rotate_max_step_px": 14,
+    "search_rotate_max_action_px": 90,
+    "search_rotate_vertical_enabled": true,
+    "search_rotate_vertical_dy_px": -26,
+    "search_rotate_vertical_up_only": true,
+    "search_rotate_vertical_flip_every": 4,
+    "search_rotate_vertical_after_s": 1.2,
+    "fast_scan_after_s": 6.0,
+    "fast_scan_interval_s": 0.2,
+    "fast_scan_dx_multiplier": 2.5,
+    "fast_scan_zoom_interval_s": 0.1
+  },
+  "simple_bot": {
+    "forward_key": "w",
+    "backward_key": "s",
+    "move_hold_s": 0.6,
+    "move_pause_s": 0.08,
+    "lost_target_timeout_s": 0.45,
+    "click_on_detect": true,
+    "preview": false
+  },
+  "minimap": {
+    "enabled": false,
+    "region": {
+      "left": 1492,
+      "top": 546,
+      "width": 29,
+      "height": 31
+    },
+    "player_hsv_low": [
+      75,
+      80,
+      110
+    ],
+    "player_hsv_high": [
+      115,
+      255,
+      255
+    ],
+    "player_min_area_px": 6.0,
+    "player_max_area_px": 420.0,
+    "lost_timeout_s": 1.8,
+    "stuck_check_interval_s": 0.8,
+    "stuck_distance_px": 2.5,
+    "stuck_timeout_s": 3.2,
+    "disable_stuck_during_engage": true,
+    "turnaround_cooldown_s": 2.0,
+    "turnaround_no_target_grace_s": 1.2,
+    "recover_freeze_s": 1.8,
+    "turnaround_rotate_dx_px": 130,
+    "turnaround_rotate_dy_px": 0,
+    "turnaround_rotate_hold_s": 0.1,
+    "turnaround_forward_s": 1.1,
+    "turnaround_button": "right",
+    "enforce_farm_area": false,
+    "restrict_to_proximity_region": true,
+    "fallback_target_max_distance_px": 260.0
+  },
+  "anti_stuck": {
+    "enabled": true,
+    "mode": "frame_motion",
+    "check_interval_s": 0.35,
+    "diff_threshold": 2.2,
+    "stuck_timeout_s": 2.4,
+    "arm_after_move_s": 0.9
+  },
+  "proximity_combat": {
+    "enabled": false,
+    "region": {
+      "left": 823,
+      "top": 416,
+      "width": 406,
+      "height": 280
+    },
+    "trigger_min_matches": 1,
+    "hold_key": "space",
+    "only_with_movement": true,
+    "release_delay_s": 0.35,
+    "orbit_enabled": true,
+    "orbit_keys": [
+      "w",
+      "a",
+      "s",
+      "d"
+    ],
+    "orbit_interval_s": 0.22,
+    "orbit_hold_s": 0.08
+  },
+  "auto_respawn": {
+    "enabled": false,
+    "file": "",
+    "threshold": 0.82,
+    "click_delay_s": 0.4,
+    "post_respawn_pause_s": 1.6,
+    "click_button": "left",
+    "click_hold_s": 0.04,
+    "click_offset_x_px": 0,
+    "click_offset_y_px": 0
+  },
+  "player_anchor": {
+    "enabled": true,
+    "file": "templates\\targets\\kozianka2.png",
+    "threshold": 0.7,
+    "scan_delay_s": 30.0,
+    "scan_max_duration_s": 20.0,
+    "scan_threshold_relax": 0.1,
+    "scan_rotate_interval_s": 0.16,
+    "scan_rotate_dx_px": 85,
+    "scan_rotate_hold_s": 0.12,
+    "resume_farm_pause_s": 1.2,
+    "multiscale_enabled": true,
+    "click_interval_s": 30.0,
+    "click_button": "left",
+    "click_hold_s": 0.04,
+    "click_offset_x_px": 0,
+    "click_offset_y_px": 0,
+    "move_settle_s": 0.04,
+    "keep_visible_enabled": true,
+    "keep_visible_missing_after_s": 0.25,
+    "keep_visible_rotate_interval_s": 0.18,
+    "keep_visible_rotate_dx_px": 42,
+    "keep_visible_rotate_dy_px": 20,
+    "keep_visible_rotate_hold_s": 0.08,
+    "keep_visible_vertical_flip_every": 2,
+    "keep_visible_track_enabled": true,
+    "keep_visible_track_interval_s": 0.12,
+    "keep_visible_target_x_ratio": 0.5,
+    "keep_visible_target_y_ratio": 0.45,
+    "keep_visible_deadzone_x_px": 130,
+    "keep_visible_deadzone_y_px": 90,
+    "keep_visible_track_gain_x": 0.08,
+    "keep_visible_track_gain_y": 0.08,
+    "keep_visible_track_max_dx_px": 55,
+    "keep_visible_track_max_dy_px": 40,
+    "keep_visible_track_hold_s": 0.08,
+    "keep_visible_track_invert_x": false,
+    "keep_visible_track_invert_y": false,
+    "after_target_lost_s": 1.4,
+    "hunt_when_no_target": true,
+    "hunt_interval_s": 0.2,
+    "hunt_dx_px": 72,
+    "hunt_dy_px": 42,
+    "hunt_full_rotation_px": 1100.0,
+    "hunt_pitch_up_dy_px": -55,
+    "hunt_hold_s": 0.12,
+    "hunt_side_steps": 8,
+    "hunt_vertical_steps": 2,
+    "click_below_px": 70,
+    "scan_rotate_dy_px": -36
+  },
+  "item_picker": {
+    "enabled": false,
+    "pick_before_new_target": true,
+    "pick_interval_s": 1.2,
+    "pick_with_key_z": true,
+    "pick_button": "left",
+    "pick_hold_s": 0.05,
+    "pick_move_settle_s": 0.05,
+    "pick_offset_x_px": 0,
+    "pick_offset_y_px": 0,
+    "pick_key_z_interval_s": 0.5,
+    "pick_detect_delay_s": 0.3
+  },
+  "auto_keys": {
+    "enabled": true,
+    "press_count": 2,
+    "press_hold_s": 0.05,
+    "press_gap_s": 0.04,
+    "use_key_down_up": true,
+    "schedule": [
+      {
+        "key": "1",
+        "interval_s": 60.0
+      },
+      {
+        "key": "2",
+        "interval_s": 15.0
+      }
+    ]
+  },
+  "prefer_autoit_click": false,
+  "prefer_pywinauto_click": false,
+  "click_backend": "arduino",
+  "arduino_port": "COM7",
+  "arduino_baudrate": 115200,
+  "arduino_timeout_s": 1.0,
+  "arduino_connect_delay_s": 2.0,
+  "health_potion": {
+    "enabled": false,
+    "region": {
+      "left": 379,
+      "top": 974,
+      "width": 92,
+      "height": 7
+    },
+    "hp_threshold_pct": 60.0,
+    "potion_key": "1",
+    "cooldown_s": 3.0,
+    "check_interval_s": 0.1,
+    "hp_hsv_low": [
+      0,
+      50,
+      20
+    ],
+    "hp_hsv_high": [
+      20,
+      255,
+      240
+    ],
+    "hp_hsv_low2": [
+      160,
+      50,
+      20
+    ],
+    "hp_hsv_high2": [
+      180,
+      255,
+      240
+    ]
+  }
+}

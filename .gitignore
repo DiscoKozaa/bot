@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.venv/
+.temp/
+.claude/
+
+build/
+dist/
+minecraft-poker/
+pydirectinput/
+
+*.log
+Thumbs.db
+Desktop.ini
